@@ -1,0 +1,14 @@
+D:\visualstudio-workspace\BankAccountSystem\BankAccountSystem\bin\Debug\net10.0\BankAccountSystem.exe
+D:\visualstudio-workspace\BankAccountSystem\BankAccountSystem\bin\Debug\net10.0\BankAccountSystem.deps.json
+D:\visualstudio-workspace\BankAccountSystem\BankAccountSystem\bin\Debug\net10.0\BankAccountSystem.runtimeconfig.json
+D:\visualstudio-workspace\BankAccountSystem\BankAccountSystem\bin\Debug\net10.0\BankAccountSystem.dll
+D:\visualstudio-workspace\BankAccountSystem\BankAccountSystem\bin\Debug\net10.0\BankAccountSystem.pdb
+D:\visualstudio-workspace\BankAccountSystem\BankAccountSystem\obj\Debug\net10.0\BankAccountSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\visualstudio-workspace\BankAccountSystem\BankAccountSystem\obj\Debug\net10.0\BankAccountSystem.AssemblyInfoInputs.cache
+D:\visualstudio-workspace\BankAccountSystem\BankAccountSystem\obj\Debug\net10.0\BankAccountSystem.AssemblyInfo.cs
+D:\visualstudio-workspace\BankAccountSystem\BankAccountSystem\obj\Debug\net10.0\BankAccountSystem.csproj.CoreCompileInputs.cache
+D:\visualstudio-workspace\BankAccountSystem\BankAccountSystem\obj\Debug\net10.0\BankAccountSystem.dll
+D:\visualstudio-workspace\BankAccountSystem\BankAccountSystem\obj\Debug\net10.0\refint\BankAccountSystem.dll
+D:\visualstudio-workspace\BankAccountSystem\BankAccountSystem\obj\Debug\net10.0\BankAccountSystem.pdb
+D:\visualstudio-workspace\BankAccountSystem\BankAccountSystem\obj\Debug\net10.0\BankAccountSystem.genruntimeconfig.cache
+D:\visualstudio-workspace\BankAccountSystem\BankAccountSystem\obj\Debug\net10.0\ref\BankAccountSystem.dll
